@@ -10,5 +10,8 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/coliff/ps-vita-covers.git"
+  },
+  "scripts": {
+    "lowercase": "node scripts/lowercase.js"
   }
 }
