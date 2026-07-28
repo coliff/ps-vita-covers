@@ -37,5 +37,4 @@ jobs:
           VALIDATE_ALL_CODEBASE: false
           VALIDATE_BIOME_FORMAT: false
           VALIDATE_BIOME_LINT: false
-          VALIDATE_EDITORCONFIG: false
           VALIDATE_GIT_COMMITLINT: false
