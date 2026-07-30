@@ -1,0 +1,25 @@
+{
+  "version": "0.2",
+  "words": [
+    "APPL",
+    "npxs",
+    "pcsa",
+    "pcsb",
+    "pcsc",
+    "pcsd",
+    "pcse",
+    "pcsf",
+    "pcsg",
+    "pcsh",
+    "ZIZMOR"
+  ],
+  "language": "en,en-US",
+  "allowCompoundWords": true,
+  "ignorePaths": [
+    "*.json",
+    "*.min.*",
+    ".gitignore",
+    "**/node_modules/**"
+  ],
+  "useGitignore": true
+}
