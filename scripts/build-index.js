@@ -78,6 +78,7 @@ function buildHtml(images) {
       margin-top: 0.35rem;
       font-size: 0.75rem;
       color: #aaa;
+      text-transform: uppercase;
       word-break: break-all;
     }
   </style>
