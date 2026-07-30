@@ -42,10 +42,13 @@ function buildHtml(images) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="PS Vita box art covers used by Vita Forever, an unofficial PS Vita games database for iPhone and iPad.">
   <meta name="apple-itunes-app" content="app-id=6770002395">
+  <meta name="color-scheme" content="dark">
   <title>PS Vita Covers</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>⚡</text></svg>">
   <style>
     * { box-sizing: border-box; }
     body {
+      color-scheme: dark;
       margin: 0;
       font-family: system-ui, sans-serif;
       background: #111;
