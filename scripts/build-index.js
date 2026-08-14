@@ -43,6 +43,7 @@ function buildHtml(images) {
   <meta name="description" content="PS Vita box art covers used by Vita Forever, an unofficial PS Vita games database for iPhone and iPad.">
   <meta name="apple-itunes-app" content="app-id=6770002395">
   <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://coliff.github.io/ps-vita-covers/">
   <title>PS Vita Covers</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>⚡</text></svg>">
   <style>
@@ -84,6 +85,12 @@ function buildHtml(images) {
       text-transform: uppercase;
       word-break: break-all;
     }
+    footer {
+      padding: 1rem 1.5rem;
+      border-top: 1px solid #333;
+      text-align: center;
+      opacity: 0.8;
+    }
   </style>
 </head>
 <body>
@@ -94,6 +101,11 @@ function buildHtml(images) {
   <main class="gallery">
 ${items}
   </main>
+  <footer>
+    <small>
+      <a href="https://github.com/coliff/ps-vita-covers">View on GitHub</a>
+    </small>
+  </footer>
 </body>
 </html>
 `;
