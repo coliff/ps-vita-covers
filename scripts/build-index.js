@@ -103,7 +103,8 @@ ${items}
   </main>
   <footer>
     <small>
-      <a href="https://github.com/coliff/ps-vita-covers">View on GitHub</a>
+      <a href="https://github.com/coliff/ps-vita-covers" target="_blank" rel="noopener">View on GitHub</a> |
+      <a href="https://apps.apple.com/us/app/vita-forever/id6770002395" target="_blank" rel="noopener">Vita Forever iOS App</a>
     </small>
   </footer>
 </body>
