@@ -13,6 +13,10 @@
   },
   "scripts": {
     "build-index": "node scripts/build-index.js",
-    "lowercase": "node scripts/lowercase.js"
+    "lowercase": "node scripts/lowercase.js",
+    "strip-webp-metadata": "node scripts/strip-webp-metadata.js"
+  },
+  "devDependencies": {
+    "node-webpmux": "^3.2.1"
   }
 }
