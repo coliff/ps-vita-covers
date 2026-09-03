@@ -29,7 +29,7 @@ function buildHtml(images) {
       const src = `covers/${filename}`;
       const label = escapeHtml(id);
       return `      <figure>
-        <img src="${src}" alt="${label}" loading="lazy" fetchpriority="low" width="143" height="182">
+        <img src="${src}" alt="${label}" loading="lazy" width="143" height="182">
         <figcaption>${label}</figcaption>
       </figure>`;
     })
@@ -39,7 +39,7 @@ function buildHtml(images) {
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width">
   <meta name="description" content="PS Vita box art covers used by Vita Forever, an unofficial PS Vita games database for iPhone and iPad.">
   <meta name="apple-itunes-app" content="app-id=6770002395">
   <meta name="color-scheme" content="dark">
