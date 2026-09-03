@@ -35,7 +35,7 @@ function buildHtml(images) {
     })
     .join("\n");
 
-  return `<!DOCTYPE html>
+  return `<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
